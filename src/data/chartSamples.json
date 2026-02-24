@@ -40,10 +40,10 @@
     "id": 2,
     "questionType": "PI",
     "explanationType": "Visual",
-    "chartImage": "pi_v_c2_s0.png",
-    "question": "Which of the following energy sources shows a multi-phase growth pattern, where an initial slow rise is followed by a period of rapid expansion, distinguishing it from sources with either steady or declining trends?",
-    "options":["Wind,", "Utility-scale Solar", "Hydro", "Peaking Gas & Liquids"],
-    "answer": "Utility-scale Solar",
+    "chartImage": "pi_v_c1_s0.png",
+    "question": "While most regions show a general alignment between changes in natural gas and electricity prices, which pair of regions stand out as outliers for having the strongest mismatch?",
+    "options":["Mid Atlantic and New York City", "Houston and Mid-Atlantic", "Northwest and Houston", "Southwest and Southern Calf"],
+    "answer": "Northwest and Houston",
     "visualExplanation": [
       {
         "stepNumber": "Step 1",
@@ -427,7 +427,7 @@
     "questionType": "RA",
     "explanationType": "Visual",
     "chartImage": "ra_v2_c14_s0.png",
-    "question": "Which group demonstrates the most compressed salary distribution, and what implication does that have for the correlation between job role and pay within that group?",
+    "question": "Which group demonstrates compressed salary distribution, and correctly portrays the correlation between job role and pay within that group?",
     "options":  ["University/College – High compression implies strong role-pay correlation", "No Education – High compression implies minimal role-pay variation", "High School – Wide range indicates strong correlation", "University/College – Wide spread implies weak correlation"],
     "answer": "No Education – High compression implies minimal role-pay variation",
     "visualExplanation": [
@@ -545,9 +545,9 @@
   "questionType": "DR",
     "explanationType": "Text",
     "chartImage": "dr_t1_c17_s0.png",
-    "question": "Which group had the highest combined percentage of respondents who said it is \"Not too/Not at all\" important or responded \"Don't Know\" about the importance of the losing presidential candidate publicly conceding?",
-    "options": ["All voters", "Trump supporters", "Clinton supporters", "Johnson/Stein supporters"],
-    "answer": "Johnson/Stein supporters",
+    "question": "Across all generations, which category showed the greatest range in spending increases?",
+    "options": ["Fuel", "Medical", "Groceries", "Hospitality"],
+    "answer": "Fuel",
     "textExplanation": [
       {
         "stepNumber": "Step 1",
@@ -620,8 +620,8 @@
       {
         "stepNumber": "Step 2",
         "stepTitle": "Compare Across Options:",
-        "stepDescription":"For each answer option, check the DALYs values of the two risk factors listed.",
-        "formula": "Median = \\frac{5th\\ value\\ +\\ 6th\\ value}{2}"
+        "stepDescription":"For each answer option, check the DALYs values of the two risk factors listed."
+       
         
       },
              {
@@ -874,7 +874,8 @@
        {
         "stepNumber": "Step 3",
         "stepTitle": "Use the formula:",
-        "formula": "\\text{Net Score} = (\\text{Less Safe} \\, \\mathbf{X} \\, -1) + (\\text{About as Safe} \\, \\mathbf{X} \\, 0) + (\\text{More Safe} \\, \\mathbf{X} \\, 1)"
+       "formula": "\\text{Net Score} = (\\text{Less Safe} \\times -1) + (\\text{About as Safe} \\times 0) + (\\text{More Safe} \\times 1)"
+
 
         
       }
@@ -908,7 +909,8 @@
         "stepNumber": "Step 2",
         "stepTitle": "Calculate the difference:",
         "stepDescription":"Calculate the difference in days above 100°F between no action and slow action for each period. " ,
-        "formula": "Difference = (No Action) \\- (Slow Action)"
+       "formula": "\\text{Difference} = \\text{(No Action)} - \\text{(Slow Action)}"
+
 
         
       },
@@ -957,7 +959,7 @@
         "stepNumber": "Step 3",
         "stepTitle": "Apply the formula:",
 
-        "formula": "Difference = |Teenagers \\% \\- Adults \\%|"
+       "formula": "\\text{Difference} = \\left| \\text{Teenagers}\\% - \\text{Adults}\\% \\right|"
         
       }
     ,
@@ -988,7 +990,8 @@
       {"stepNumber": "Step 2",
         "stepTitle": "Track the change:",
         "stepDescription":"Visually track the movement of the orange bars from Trump to Harris, and from Harris to Undecided. Use the following formulas:",
-        "formula": "New Harris = Harris total \\+ Trump lean; New Undecided = Undecided \\+ Harris lean.",
+        "formula": "\\begin{align*} \\text{New Harris} &= \\text{Harris total} + \\text{Trump lean} \\ - \\text{Harris lean} \\\\ \\text{New Undecided} &= \\text{Undecided} + \\text{Harris lean} \\end{align*}",
+
 
         "highlightedChartImage": "cdv_v1_c29_s2.png"
         
@@ -1032,7 +1035,7 @@
       {"stepNumber": "Step 3",
         "stepTitle": "Find the Median :",
         "stepDescription":"Focus on the bar that is sixth in the sorted order, as this represents the median emission value.",
-        "formula": "Median = Middle value in sorted list.",
+        "formula": "\\text{Median} = \\text{Middle value in sorted list.}",
         "highlightedChartImage": "cdv_v2_c30_s3.png"
       }
     ]
@@ -1056,7 +1059,7 @@
       {"stepNumber": "Step 2",
         "stepTitle": "Calculate Needed Increase:",
         "stepDescription":"For each highlighted green bar below 75%, visually estimate the gap between the top of the bar and the 75% line.",
-        "formula": "Needed Increase = 75\\% \\- Height of Green Bar",
+        "formula": "\\text{Needed Increase} = 75\\% - \\text{Height of Green Bar}",
 
         "highlightedChartImage": "cdv_v3_c31_s2.png"
       },
@@ -1074,9 +1077,9 @@
     "questionType": "CDV",
     "explanationType": "Visual",
     "chartImage": "cdv_v4_c32_s0.png",
-    "question": "In which transition between administrations does the pattern of partially deleted sites shift from supplementing fully deleted sites to dominating them in proportion?",
-    "options": ["Between Bush and Obama (2008–2009)", "Between Obama and Trump (2016–2017)", "Between 2003 and 2004", "Between 2006 and 2007"],
-    "answer": "Between Obama and Trump (2016–2017)",
+    "question": "Which news outlet has the greatest disparity in its age distribution, measured as the sum of absolute percentage differences from a uniform 25% distribution across all four age groups?",
+    "options": ["NPR", "MSNBC", "New York Times", "Fox News"],
+    "answer": "MSNBC",
     "visualExplanation": [
       {
         "stepNumber": "Step 1",
@@ -1087,7 +1090,8 @@
       {"stepNumber": "Step 2",
         "stepTitle": "Identify Supplementing vs. Dominating:",
         "stepDescription":"For each outlet, visually estimate how far each bar is from the 25% horizontal line (the uniform distribution), using the formula:",
-        "formula": "Disparity = |bar height \\- 25| summed across all four bars",
+        "formula": "\\text{Disparity} = |\\text{bar height} - 25| \\text{ summed across all four bars}",
+
 
         "highlightedChartImage": "cdv_v4_c32_s2.png"
       },
